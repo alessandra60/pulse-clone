@@ -1156,3 +1156,8 @@ This file is updated automatically by GitHub Actions.
 - Daily note: Checked in a short progress note for the project today.
 - Logged at: 2026-12-04 09:11:07 AM America/Toronto
 - Next focus: Create a pricing or premium comparison section.
+
+- Last automated update: 2026-12-05
+- Daily note: Captured today's progress snapshot for the case study.
+- Logged at: 2026-12-05 09:09:39 AM America/Toronto
+- Next focus: Add a testimonials carousel.
