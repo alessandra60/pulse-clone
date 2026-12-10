@@ -1181,3 +1181,8 @@ This file is updated automatically by GitHub Actions.
 - Daily note: Checked in a short progress note for the project today.
 - Logged at: 2026-12-09 09:13:19 AM America/Toronto
 - Next focus: Add a second theme direction for experimentation.
+
+- Last automated update: 2026-12-10
+- Daily note: Captured today's progress snapshot for the case study.
+- Logged at: 2026-12-10 09:13:37 AM America/Toronto
+- Next focus: Polish footer and social links.
