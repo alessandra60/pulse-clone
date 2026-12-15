@@ -1206,3 +1206,8 @@ This file is updated automatically by GitHub Actions.
 - Daily note: Checked in a short progress note for the project today.
 - Logged at: 2026-12-14 09:14:11 AM America/Toronto
 - Next focus: Create a modal login form inspired by Spotify.
+
+- Last automated update: 2026-12-15
+- Daily note: Captured today's progress snapshot for the case study.
+- Logged at: 2026-12-15 09:12:54 AM America/Toronto
+- Next focus: Add subtle scroll reveals for cards and sections.
